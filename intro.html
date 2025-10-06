@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to Machine Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section>
+    <h1>🤖 Introduction to Machine Learning</h1>
+    <p>
+      Machine Learning (ML) is a branch of Artificial Intelligence where computers learn from data 
+      instead of being explicitly programmed. It helps in making predictions, recognizing patterns, and automating decisions.
+    </p>
+
+    <h2>💡 Real-World Examples</h2>
+    <ul>
+      <li>YouTube recommends videos based on your watch history.</li>
+      <li>Google Photos identifies faces automatically.</li>
+      <li>Amazon suggests products based on your browsing.</li>
+    </ul>
+
+    <h2>🧠 Simple Python Example</h2>
+    <pre><code>
+from sklearn.linear_model import LinearRegression
+import numpy as np
+
+# Example: Predict salary based on experience
+X = np.array([[1], [2], [3], [4], [5]])  # years of experience
+y = np.array([35000, 40000, 50000, 60000, 70000])  # salary
+
+model = LinearRegression()
+model.fit(X, y)
+
+prediction = model.predict([[6]])
+print("Predicted salary:", prediction[0])
+    </code></pre>
+
+    <p>This is how a machine “learns” from data and predicts outcomes!</p>
+
+    <a href="index.html">⬅ Back to Topics</a>
+  </section>
+</body>
+</html>
